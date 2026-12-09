@@ -38,8 +38,9 @@ console.log(palindromo(" "))
 console.log(palindromo(""))
 console.log(palindromo("0P"))
 
-/* primeiro armazenei em uma variavel a frase ja formatada, 
-depois criei duas variaveis aonde uma e o primeiro indice da frase e a outra e o ultimo indice,
-depois pecorri no while e fiz uma verificação, se o primeiro indice for diferente do ultimo, então já retorna false,
-se for verdadeiro continua e assim vai percorrendo todos os indice da frase.
+/* Primeiro armazenei em uma variável a frase já formatada (tudo minúsculo, sem acento e só com letras e números).
+Depois criei duas variáveis: uma é o primeiro índice da frase (start) e a outra é o último índice (end).
+Depois percorri a frase no while e fiz uma verificação: se a letra na posição start for diferente da letra na posição end, já retorna false.
+Se forem iguais, start avança uma posição e end volta uma posição, e assim os dois vão se aproximando do meio da frase.
+Se todas as letras comparadas forem iguais, a função retorna true.
 */
